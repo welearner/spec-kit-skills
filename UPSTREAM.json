@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/github/spec-kit.git",
-  "ref": "main",
-  "commit": "f4b242354b8f2c0e4b7d4343f545166b15410879",
-  "version": "1.5.1.dev0"
+  "ref": "v1.5.0",
+  "commit": "5e688358d1b016b4ea9ff0c06d463e0a526bdecf",
+  "version": "1.5.0"
 }
